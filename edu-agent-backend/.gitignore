@@ -1,0 +1,13 @@
+# Maven
+target/
+
+# Java
+*.class
+*.jar
+
+# 日志
+logs/
+*.log
+
+# 环境变量
+.env
